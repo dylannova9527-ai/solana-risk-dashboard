@@ -58,3 +58,11 @@ npm run test:e2e
 ```
 
 单测覆盖地址解码、证据归属、字段缺失及错误映射。HTTP 测试启动本地服务，经过真实表单路由和 JSON 接口，验证本地样本、错误状态、缓存和 Pro 鉴权请求设置。自动测试中的 CoinGecko 响应使用内存替身。
+
+## Screenshots
+
+These screenshots show explicitly labeled local examples, not real market data.
+
+![Tide example: evidence cards and source labels](docs/demo-tide.png)
+
+![Sandbar example: unavailable evidence is not fabricated](docs/demo-sandbar.png)
